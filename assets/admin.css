@@ -1,0 +1,326 @@
+/* StockReviva for WooCommerce Admin Styles */
+
+.stockreviva-wrap {
+  max-width: 1280px;
+  margin: 18px 20px 32px 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+.stockreviva-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.stockreviva-title-group h1 {
+  margin: 0 0 4px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  padding: 0;
+}
+
+.stockreviva-subtitle {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.stockreviva-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.stockreviva-btn-primary {
+  background: #059669 !important;
+  border-color: #047857 !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  border-radius: 7px !important;
+  padding: 4px 16px !important;
+  height: auto !important;
+  line-height: 28px !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.stockreviva-btn-primary:hover {
+  background: #047857 !important;
+}
+
+.stockreviva-tabs {
+  display: flex;
+  gap: 6px;
+  border-bottom: 1px solid #dcdcde;
+  margin-bottom: 20px;
+}
+
+.stockreviva-tab {
+  padding: 10px 16px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 13.5px;
+  color: #4b5563;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.stockreviva-tab:hover {
+  color: #059669;
+}
+
+.stockreviva-tab-active {
+  color: #059669;
+  border-bottom-color: #059669;
+}
+
+.stockreviva-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.stockreviva-kpi-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 16px 18px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.stockreviva-kpi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.stockreviva-kpi-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.stockreviva-kpi-value {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.2;
+  margin: 4px 0;
+}
+
+.stockreviva-kpi-value.stockreviva-danger {
+  color: #b91c1c;
+}
+
+.stockreviva-kpi-value.stockreviva-success {
+  color: #059669;
+}
+
+.stockreviva-kpi-value.stockreviva-warning {
+  color: #b45309;
+}
+
+.stockreviva-kpi-sub {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.stockreviva-badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.stockreviva-badge-red {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.stockreviva-badge-amber {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.stockreviva-badge-blue {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.stockreviva-badge-green {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.stockreviva-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.stockreviva-card h2 {
+  margin-top: 0;
+  font-size: 16px;
+  color: #111827;
+}
+
+.stockreviva-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.stockreviva-filter-pills {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.stockreviva-pill {
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 7px;
+  color: #374151;
+  background: #f3f4f6;
+}
+
+.stockreviva-pill-active {
+  background: #111827;
+  color: #ffffff;
+}
+
+.stockreviva-table-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.stockreviva-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.stockreviva-table th {
+  text-align: left;
+  padding: 10px 14px;
+  background: #f9fafb;
+  color: #4b5563;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 12px;
+}
+
+.stockreviva-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid #f3f4f6;
+  vertical-align: middle;
+}
+
+.stockreviva-table tr:hover td {
+  background: #f9fafb;
+}
+
+.stockreviva-prod-title {
+  font-weight: 600;
+  color: #111827;
+  max-width: 280px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  text-decoration: none;
+}
+
+a.stockreviva-prod-title:hover {
+  color: #059669;
+  text-decoration: underline;
+}
+
+.stockreviva-prod-meta {
+  font-size: 11.5px;
+  color: #6b7280;
+}
+
+.stockreviva-actions-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+.stockreviva-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #f9fafb;
+  font-size: 12.5px;
+  color: #4b5563;
+}
+
+.stockreviva-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.stockreviva-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.stockreviva-field label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 5px;
+}
+
+.stockreviva-field input[type="text"],
+.stockreviva-field input[type="number"],
+.stockreviva-field input[type="date"],
+.stockreviva-field textarea {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 7px 10px;
+}
+
+.stockreviva-empty {
+  padding: 46px 24px;
+  text-align: center;
+  color: #6b7280;
+}
+
+@media (max-width: 960px) {
+  .stockreviva-kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .stockreviva-grid-2,
+  .stockreviva-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
